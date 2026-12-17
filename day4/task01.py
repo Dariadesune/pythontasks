@@ -19,7 +19,3 @@ user = User(**user_data)
 
 json_data = user.model_dump_json()
 print(json_data)
-
-
-user2 = User.model_validate_json(json_data)
-print(user2)
